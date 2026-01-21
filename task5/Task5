@@ -1,0 +1,66 @@
+Task 5 – Strategy & Leadership
+
+1. Sprint velocity dropping due to flaky automation tests
+
+First, I would accept that flaky tests are a technical problem, not a people problem.
+
+I would start by identifying which tests are failing frequently and analyze the reasons — such as timing issues, unstable UI locators, test data dependency, environment instability, or parallel execution conflicts.
+
+Short-term actions:
+
+Mark highly flaky tests as non-blocking for the pipeline temporarily
+Fix obvious issues like hard sleeps, poor locators, and shared test data
+Add proper waits and cleanup steps
+Stabilize CI environment if needed
+
+Medium-term actions:
+
+Divide ownership of automation modules among team members
+Introduce mandatory code reviews for automation changes
+Maintain a small document for common automation best practices
+Schedule weekly maintenance time for test stability
+
+Long-term approach:
+
+Track flaky test percentage as a quality metric
+Improve framework design if required
+Focus on fewer but reliable critical path tests
+
+The goal is to make automation trustworthy again, because unreliable automation hurts both delivery speed and team confidence.
+
+
+2. Critical bugs found in production that were missed in QA
+
+My first priority would be to help resolve the customer issue quickly.
+
+Immediate steps:
+
+Acknowledge the issue to the client
+Coordinate with development for a hotfix
+Verify the fix properly before redeployment
+Keep stakeholders informed
+
+After stabilization, I would focus on understanding *whyit was missed:
+
+Was the scenario not covered in test cases?
+Was the data different in production?
+Was it an environment-specific issue?
+Was there a gap in regression testing?
+
+Process improvements:
+
+Add missing test scenarios to regression suite
+Automate those scenarios
+Improve test case reviews
+Add risk-based testing for critical flows
+Strengthen release checklist and sign-off criteria
+
+Team level:
+
+Conduct a blameless retrospective
+Improve requirement clarity and test design discussions
+Encourage engineers to think from an end-user perspective
+
+Mistakes happen, but the real value is making sure the same issue doesn’t happen again.
+
+
